@@ -20,7 +20,7 @@ INCLUDES	:=	include GameShare/sdk/include GameShare/sdk/src
 
 APP_TITLE	:=	ButtonBreakSwitch 2
 APP_AUTHOR	:=	StrongEnough
-APP_VERSION	:=	0.8.0
+APP_VERSION	:=	1.0.0
 
 #---------------------------------------------------------------------------------
 # options for code generation
